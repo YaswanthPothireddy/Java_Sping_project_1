@@ -1,2 +1,2 @@
-# Java_Sping_project_1
-student management system
+# shekar_java_Spring_project_1
+Student Management System
